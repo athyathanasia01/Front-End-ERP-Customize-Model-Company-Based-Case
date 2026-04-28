@@ -1,0 +1,299 @@
+main {
+    padding-inline: 30px;
+    padding-block: 20px;
+}
+
+.title {
+    font-size: 20pt;
+    font-weight: bold;
+    color: #000000;
+}
+
+section.section-content {
+    background-color: white;
+    padding-bottom: 12px;
+
+    border-radius: 5px;
+    box-shadow: 2px 3px 10px rgba(0, 0, 0, 0.32);
+}
+
+/* coloring change in JS */
+section.section-content .header-content {
+    flex: 1;
+    display: flex;
+    padding-inline: 20px;
+    padding-bottom: 20px;
+    padding-top: 10px;
+    margin-top: 10px;
+    background-color: #000000;
+
+    align-items: flex-end;
+    justify-content: flex-start;
+    gap: 23px;
+
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    box-shadow: 2px 3px 10px rgba(0, 0, 0, 0.32);
+
+    max-height: 90px;
+}
+
+.header-content .product-part-chooser,
+.header-content .part-name-chooser {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.product-part-chooser,
+.part-name-chooser {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.product-part-chooser label,
+.part-name-chooser label,
+.engineer-name-chooser label {
+    font-size: 12pt;
+    font-weight: normal;
+    color: white;
+}
+
+.dropdown-fixed-width {
+    width: 160px;
+    text-align: start;
+}
+
+.engineer-name-chooser .dropdown-fixed-width {
+    width: 200px;
+}
+
+.dropdown {
+    border-radius: 5px;
+}
+
+.product-part-chooser .dropdown a.btn,
+.part-name-chooser .dropdown a.btn,
+.engineer-name-chooser .dropdown a.btn {
+    color: black;
+    background-color: white;
+}
+
+.engineer-name-chooser .dropdown a.btn {
+    display: inline-block;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.product-part-chooser .dropdown a.btn:hover,
+.part-name-chooser .dropdown a.btn:hover,
+.engineer-name-chooser .dropdown a.btn:hover {
+    color: white;
+    background-color: #595959;
+    border: 0px;
+}
+
+.header-content a.btn {
+    color: #000000;
+    background-color: white;
+}
+
+.header-content a.btn:hover {
+    color: white;
+    background-color: #000000;
+    border: 0px;
+}
+
+.header-content button.btn-sort {
+    color: black;
+    background-color: white;
+    min-width: 120px;
+    text-align: center;
+}
+
+.header-content button.btn-sort:hover {
+    color: white;
+    background-color: #595959;
+    border: 0px;
+}
+/* coloring change in JS */
+section.section-content .table-content {
+    display: flex;
+    flex-direction: column;
+    padding-inline: 29px;
+    padding-top: 18px;
+}
+
+.table-content .table-title {
+    display: flex;
+    justify-content: space-between;
+
+    align-items: flex-end;
+}
+
+.table-content#badpart .table-title span {
+    font-size: 30px;
+    font-weight: bold;
+    color: #A93234;
+}
+
+.table-content#goodpart .table-title span {
+    font-size: 30px;
+    font-weight: bold;
+    color: #3238A9;
+}
+
+.table-content#unrepairpart .table-title span {
+    font-size: 30px;
+    font-weight: bold;
+    color: #595959;
+}
+
+.table-content#returnpart .table-title span {
+    font-size: 30px;
+    font-weight: bold;
+    color: #A9A932;
+}
+
+.table-title .menu-button {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.table-title .menu-button a.btn {
+    color: white;
+    background-color: #595959;
+    border: 0px;
+
+    justify-content: center;
+}
+
+.table-title .menu-button a.btn:hover {
+    background-color: #000000;
+    transform: translateY(3%);
+}
+
+.table-content table {
+    margin-block: 21px;
+
+    border-collapse: collapse;
+    border-spacing: 0;
+    overflow: hidden;
+    width: 100%;
+}
+
+.table-content table thead th {
+    text-align: center;
+    vertical-align: middle;
+    border-top: 1px solid #000000 !important;
+    border-bottom: 1px solid #000000 !important;
+    background-color: #000000 !important; 
+    color: white !important;
+    border-left: none !important;
+    border-right: none !important;
+}
+
+.table-content table tbody td {
+    text-align: center;
+    vertical-align: middle;
+    border: 1px solid transparent !important;
+    border-left: 1px solid transparent !important;
+    border-right: 1px solid transparent !important;
+}
+
+.table-content table tbody tr:last-child td {
+    border-bottom: 1px solid #000000 !important;
+}
+
+table tbody td button {
+    padding: 7px 10px;
+    border-radius: 5px;
+
+    min-height: 40px;
+}
+
+table tbody td button.see-detail {
+    background-color: #595959;
+    color: white;
+    border: none;
+
+    font-size: 10pt;
+    font-weight: 400;
+}
+
+table tbody td button.see-detail:hover {
+    cursor: pointer;
+    background-color: #000000;
+    color: white;
+}
+
+table tbody td button.edit {
+    background-color: #C9211E;
+    color: white;
+    border: none;
+}
+
+table tbody td button.edit:hover {
+    cursor: pointer;
+    background-color: #96100E;
+    color: white;
+}
+
+tbody tr:hover td {
+  background-color: #e8ecff !important;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.table-content .pagination .page-link {
+    color: #000000 !important;
+}
+
+.table-content .pagination .page-link.active {
+    background-color: #96100E !important;
+    color: white !important;
+}
+
+.page-link,
+.page-link:focus,
+.page-link:active,
+.page-link:focus-visible,
+.page-link:visited {
+    outline: none !important;
+    box-shadow: none !important;
+    -webkit-tap-highlight-color: transparent !important;
+}
+
+.page-link:-webkit-any-link:focus {
+    outline: none !important;
+}
+
+.page-link::-moz-focus-inner {
+    border: 0 !important;
+}
+
+.tooltip.multiline .tooltip-inner {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    border: 1px solid #dddddd;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    max-width: 300px;
+    white-space: normal;
+    text-align: start;
+}
+
+.tooltip.multiline .tooltip-arrow::before {
+    background-color: #ffffff !important;
+    border: 1px solid #dddddd;
+}
+
+.tooltip.multiline.show {
+    opacity: 1 !important;
+}
+
+.hidden {
+    display: none;
+}

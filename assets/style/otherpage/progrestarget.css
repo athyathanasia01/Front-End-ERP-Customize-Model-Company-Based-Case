@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    height: 100%;
+
+    z-index: 100;
+}
+
+main {
+    margin: 20px 30px;
+    padding-inline: 30px;
+    padding-block: 20px;
+
+    height: calc(100vh - 170px);
+    display: flex;
+    flex-direction: column;
+
+    background-color: white;
+    border-radius: 9px;
+    box-shadow: 3px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1; /* ini penting supaya isi (chart-wrapper) bisa stretch */
+}
+
+.header-content h2 {
+    text-align: center;
+    margin: 10px 0;
+    flex-shrink: 0;
+
+    color: #000000;
+}
+
+.chart-wrapper {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Sumbu Y tetap */
+.y-axis-container {
+    width: 80px;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-right: 1px solid #ddd;
+}
+
+/* Container chart scroll horizontal */
+.chart-container {
+    flex: 1;
+    overflow-x: auto;
+    width: 100%;
+    overflow-y: hidden;
+}
+
+/* Lebar chart besar agar bisa scroll */
+.chart-scroll {
+    width: 1600px;
+    height: 100%;
+}
+
+#mainChart, #yAxisChart {
+    height: 100% !important;
+}
+
+.y-axis-container {
+    display: none;
+}
+
+/* Hilangkan scrollbar horizontal */
+.chart-container::-webkit-scrollbar {
+    height: 8px;
+}
+    
+.chart-container::-webkit-scrollbar-thumb {
+    display: none;
+}
+
+.chart-container::-webkit-scrollbar-track {
+    display: none;
+}

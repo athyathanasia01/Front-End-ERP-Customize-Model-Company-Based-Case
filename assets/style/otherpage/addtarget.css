@@ -1,0 +1,264 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+
+    background-image: url('../images/background_login.png');
+    z-index: 100;
+    background-color: #D9D9D9 !important;
+}
+
+.detail-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 30px;
+    gap: 8px;
+}
+
+.detail-container .top-header-detail {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.top-header-detail span {
+    font-size: 16pt;
+    font-weight: bold;
+    color: #000000;
+}
+
+.top-header-detail input {
+    width: 120px;
+    font-size: 12pt;
+    font-weight: normal;
+    text-align: right;
+
+    padding: 7px 7px;
+    border-radius: 5px;
+    border: 1px solid #BCBCBC;
+    color: #000000; 
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    margin-inline: 12px;
+    background-color: white;
+
+    align-items: center;
+    justify-content: center;
+    justify-self: center;
+    width: 100%;
+    padding-bottom: 10px;
+    margin-inline: 20px;
+    margin-bottom: 8px;
+
+    border-radius: 5px;
+    box-shadow: 2px 3px 10px rgba(0, 0, 0, 0.32);
+}
+
+.content .detail-edit-header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: #000000;
+    padding: 10px 8px;
+    width: 100%;
+
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    box-shadow: 2px 3px 10px rgba(0, 0, 0, 0.32);
+}
+
+.detail-edit-header span {
+    font-size: 16pt;
+    font-weight: bold;
+    color: white;
+    padding-inline: 18px;
+}
+
+.content .detail-edit-content {
+    display: flex;
+    flex-direction: column;
+    padding: 20px 20px;
+    gap: 10px;
+
+    width: 100%;
+}
+
+.detail-edit-content .target-revenue {
+    display: grid;
+    grid-template-columns: 1fr 4fr 1fr;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    padding-inline: 3px;
+}
+
+.target-revenue span {
+    font-size: 12pt;
+    font-weight: bold;
+    color: #000000;
+    width: 220px;
+    margin-right: 10px;
+}
+
+.target-revenue input {
+    font-size: 12pt;
+    font-weight: normal;
+    padding: 7px 7px;
+    border-radius: 5px;
+    border: 1px solid #BCBCBC;
+    color: #000000;
+}
+
+.target-revenue button {
+    padding: 8px 12px;
+    text-transform: uppercase;
+    color: white !important;
+    background-color: #595959 !important;
+    justify-self: flex-end;
+
+    text-align: center;
+    border-radius: 5px;
+    width: 120px;
+
+    
+}
+
+.target-revenue button:hover {
+    background-color: #000000 !important;
+    color: white !important;
+    transform: translateY(3%);
+}
+
+.target-revenue button:disabled {
+    background-color: #989ce9;
+    opacity: 0.6;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.detail-edit-content .daily-plan-revenue.hidden {
+    display: none;
+}
+
+.detail-edit-content .daily-plan-revenue {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.radio-cards {
+    display: flex;
+    gap: 1rem;
+}
+
+.monthly-radio-card,
+.daily-radio-card {
+    display: inline-block;
+    border: 2px solid #000000;
+    border-radius: 5px;
+    padding: 1.2rem 2rem;
+    cursor: pointer;
+    transition: 0.3s;
+    min-width: 240px;
+    text-align: left;
+}
+
+.monthly-radio-card:hover, .daily-radio-card:hover {
+    background-color: #595959 !important;
+    color: white !important;
+    border: none !important;
+
+    transform: translateY(3%);
+}
+
+
+.monthly-radio-card:hover .title,
+.monthly-radio-card:hover .value,
+.daily-radio-card:hover .title,
+.daily-radio-card:hover .value {
+    color: white;
+}
+
+.monthly-radio-card .title,
+.daily-radio-card .title {
+    font-size: 14px;
+    color: #000000;
+    font-weight: 500;
+}
+
+.monthly-radio-card .value,
+.daily-radio-card .value {
+    font-size: 20px;
+    font-weight: bold;
+    color: #000000;
+}
+
+/* Hide the default radio */
+.radio-cards input[type="radio"],
+.radio-cards input[type="radio"] {
+    display: none;
+}
+
+/* Style ketika dipilih */
+.radio-cards input[type="radio"]:checked + label,
+.radio-cards input[type="radio"]:checked + label {
+    background: #000000;
+    color: white;
+}
+
+.radio-cards input[type="radio"]:checked + label .title,
+.radio-cards input[type="radio"]:checked + label .title,
+.radio-cards input[type="radio"]:checked + label .value,
+.radio-cards input[type="radio"]:checked + label .value {
+    color: white;
+}
+
+.detail-container .button-container {
+    display: flex;
+    gap: 12px;
+
+    align-self: flex-end;
+    padding-right: 3px;
+    padding-block: 18px;
+}
+
+.button-container button {
+    padding: 8px 12px;
+    text-transform: uppercase;
+    color: white !important;
+
+    text-align: center;
+    border-radius: 5px;
+    border: none !important;
+    width: 120px;
+}
+
+button#cancel-button {
+    background-color: #d42a2a !important;
+}
+
+button#finish-button {
+    background-color: #4d53ce !important;
+}
+
+button#cancel-button:hover {
+    background-color: #b11d1d !important;
+    transform: translateY(3%);
+}
+
+button#finish-button:hover {
+    background-color: #3238A9 !important;
+    transform: translateY(3%);
+}

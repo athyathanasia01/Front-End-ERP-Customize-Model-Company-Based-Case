@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+
+    background-image: url('../images/background_login.png');
+    z-index: 100;
+}
+
+html, body {
+    height: 100%;
+    overflow: hidden;
+}
+
+.half-circle {
+    position: absolute;
+    bottom: -150px; /* biar cuma setengah yang kelihatan */
+    left: 50%;
+    transform: translateX(-71%) translateY(8%);
+    width: 1100px;
+    height: 550px;
+    background-color: #ceb1b1e5;
+    border-top-left-radius: 550px;
+    border-top-right-radius: 550px;
+    z-index: 1;
+    box-shadow: 13px -8px 12px rgba(201, 33, 30, 0.425);
+}
+
+.container-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    height: 100vh;
+    width: 100%;
+
+    position: relative;
+    z-index: 10;
+}
+
+.container-content .login-left {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 50%;
+    background-color: transparent;
+    padding: 20px;
+    padding-top: 70px;
+}
+
+.login-left .title-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    text-align: flex-start;
+    width: 100%;
+    height: 100%;
+}
+
+.login-left .title-container .context-title {
+    font-size: 30pt;
+    font-weight: 600;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 1pt;
+    text-shadow: 3px 4px 4px rgba(201, 33, 30, 0.74);
+}
+
+.login-left .title-container .context-subtitle {
+    font-size: 14pt;
+    font-weight: 600;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 1pt;
+    text-shadow: 3px 4px 4px rgba(201, 33, 30, 0.74);
+}
+
+.container-content .login-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    width: 40%;
+    height: 100%;
+    background-color: white;
+    
+    padding: 70px;
+    box-shadow: -2px -3px 20px rgba(0, 0, 0, 0.4);
+}
+
+.login-right span {
+    font-size: 20pt;
+    font-weight: 600;
+    color: #000000;
+    letter-spacing: 1pt;
+    margin-bottom: 10px;
+}
+
+.login-right form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    vertical-align: top;
+    gap: 17px;
+    width: 100%;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    font-size: 12pt;
+    color: black;
+}
+
+form input:focus {
+    outline: none;
+    box-shadow: 0 2px 5px rgba(50, 56, 169, 0.5);
+}
+
+form .login-checkbox-container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: justify;
+    background-color: transparent;
+    white-space: nowrap;
+    margin-bottom: 12px;
+    margin-left: 3px;
+}
+
+form .login-checkbox-container input[type="checkbox"] {
+    margin-right: 10px;
+    box-shadow: 0 0 0 0 transparent;
+}
+
+form .login-checkbox-container input[type="checkbox"]:focus {
+    box-shadow: 0 0 0 0 transparent;
+}
+
+form .login-checkbox-container label {
+    font-size: 12pt;
+    color: black;
+    font-weight: normal;
+}
+
+form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #595959;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 14pt;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #000000;
+    transform: translateY(3%);
+}
+
+img.mascott-RC-hitachi {
+    position: absolute;
+    pointer-events: none;
+    bottom: 0;
+    transform: translateX(3%) translateY(4%);
+    width: 980px;
+    height: auto;
+    z-index: 20;
+}

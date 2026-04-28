@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <title>Athanasia Repair Center Indonesia</title>
+
+    <link rel="icon" type="image/png" href="../assets/images/logo_browser.png" />
+
+    <!-- style -->
+    <link rel="stylesheet" href="../assets/style/style.css" />
+    <link rel="stylesheet" href="../assets/style/sectionstyle/home.css" />
+
+    <!-- style bootstrap -->
+    <link 
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" 
+        rel="stylesheet" 
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" 
+        crossorigin="anonymous"
+    >
+
+    <!-- font awesome for icon -->
+    <link 
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" 
+        rel="stylesheet"
+    >
+
+    <!-- fonts Poppins -->
+    <link 
+        rel="preconnect" 
+        href="https://fonts.googleapis.com"
+    >
+    <link 
+        rel="preconnect" 
+        href="https://fonts.gstatic.com" 
+        crossorigin
+    >
+    <link 
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" 
+        rel="stylesheet"
+    >
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="jumbotron">
+            <div class="jumbotron-left">
+                <button id="openDrawer" class="drawer-button">
+                    <img 
+                        src="../assets/images/drawer_nav_icon.png"
+                        alt="Drawer Icon"
+                        class="drawer-icon"
+                    />
+                </button>
+            </div>
+
+            <div class="jumbotron-center">
+                <h2></h2>
+                <span>Part of Athanasia Corporation Indonesia</span>
+            </div>
+
+            <div class="jumbotron-right d-flex align-items-center">
+                <img 
+                    src="../assets/images/profile.png"
+                    alt="Profile Picture"
+                    class="profile-picture"
+                    style="width:23px; height:23px; border-radius:50%;"
+                />
+                <div class="dropdown-profile">
+                    <button class="btn btn-transparant dropdown-toggle d-flex align-items-center" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false" style="color: white;"></button>
+                    <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end" aria-labelledby="dropdownMenuButton">
+                        <li><a class="dropdown-item" href="../otherpage/profile.html">Profile</a></li>
+                        <li><a class="dropdown-item" href="#">Settings</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="#">Logout</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVIGATION DRAWER -->
+    <div id="drawerOverlay" class="overlay"></div>
+    <div id="navDrawer" class="navigationDrawer">
+        <ul class="drawer-menu-top">
+            <li class="masterdata-drawer">
+                <a href="#" data-target="masterdata" class="active">
+                    <img 
+                        src="../assets/images/ic_master_data_active.png"
+                        alt="Master Data Active"
+                        class="drawer-icon cur"
+                    />
+                    <img 
+                        src="../assets/images/ic_master_data_hover.png"
+                        alt="Master Data Active"
+                        class="drawer-icon hover hidden"
+                    />
+                    Master Data
+                </a>
+            </li>
+            <li class="leaderboard-drawer">
+                <a href="leaderboard.html" data-target="leaderboard">
+                    <img 
+                        src="../assets/images/ic_leaderboard_non_active.png"
+                        alt="Leaderboard"
+                        class="drawer-icon cur"
+                    />
+                    <img 
+                        src="../assets/images/ic_leaderboard_hover.png"
+                        alt="Leaderboard"
+                        class="drawer-icon hover hidden"
+                    />
+                    Leaderboard
+                </a>
+            </li>
+            <li class="targetting-drawer">
+                <a href="targetting.html" data-target="targetting">
+                    <img 
+                        src="../assets/images/ic_target_non_active.png"
+                        alt="Targetting"
+                        class="drawer-icon cur"
+                    />
+                    <img 
+                        src="../assets/images/ic_target_hover.png"
+                        alt="Targetting"
+                        class="drawer-icon hover hidden"
+                    />
+                    Targetting
+                </a>
+            </li>
+            <li class="report-drawer">
+                <a href="report.html" data-target="report">
+                    <img 
+                        src="../assets/images/ic_report_non_active.png"
+                        alt="Report"
+                        class="drawer-icon cur"
+                    />
+                    <img 
+                        src="../assets/images/ic_report_hover.png"
+                        alt="Report"
+                        class="drawer-icon hover hidden"
+                    />
+                    Report
+                </a>
+            </li>
+        </ul>
+
+        <ul class="drawer-menu-bottom">
+            <li class="logout-drawer">
+                <a href="../index.html" data-target="logout" id="logoutButton" class="active">
+                    <img 
+                        src="../assets/images/ic_logout_non_active.png"
+                        alt="Logout"
+                        class="drawer-icon"
+                    />
+                    Logout
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <!-- MAIN CONTENT: HOME -->
+    <main>
+        <span class="title">Inventory Summary Production</span>
+        <section class="section-content">
+            <div class="header-content">
+                <div class="product-part-chooser">
+                    <label>Product Part</label>
+                    <div class="dropdown">
+                        <a class="btn btn-secondary dropdown-toggle dropdown-fixed-width d-flex justify-content-between align-items-center text-start ps-3" id="btnPart" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Select Part
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#" data-value="bad">Bad Part</a></li>
+                            <li><a class="dropdown-item" href="#" data-value="good">Good Part</a></li>
+                            <li><a class="dropdown-item" href="#" data-value="unrepair">Unrepair Part</a></li>
+                            <li><a class="dropdown-item" href="#" data-value="return">Return Part</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="part-name-chooser">
+                    <label>Part Name</label>
+                    <div class="dropdown">
+                        <a class="btn btn-secondary dropdown-toggle dropdown-fixed-width d-flex justify-content-between align-items-center text-start ps-3" id="btnPartName" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            All Part Name
+                        </a>
+                        <ul class="dropdown-menu">
+                            
+                        </ul>
+                    </div>
+                </div>
+                <div class="engineer-name-chooser">
+                    <label>Engineer Name</label>
+                    <div class="dropdown">
+                        <a class="btn btn-secondary dropdown-toggle dropdown-fixed-width d-flex justify-content-between align-items-center text-start ps-3" id="btnPartName" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            All Engineer
+                        </a>
+                        <ul class="dropdown-menu">
+                            
+                        </ul>
+                    </div>
+                </div>
+                <button class="btn btn-secondary btn-sort" id="btn-sort-filter" value="desc">Old 👉 New</button>
+            </div>
+
+            <div class="table-content" id="badpart">
+                <div class="table-title">
+                    <span>
+                        Bad Part
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" data-bs-html="true" data-bs-custom-class="multiline" data-bs-toggle="tooltip" data-bs-placement="top" title="Bad Part is a group of bad master data product to repair by engineer. It saves several product input in daily and past which has not repaired yet.">
+                            <path d="M8 15C4.13401 15 1 11.866 1 8C1 4.13401 4.13401 1 8 1C11.866 1 15 4.13401 15 8C15 11.866 11.866 15 8 15ZM8 16C12.4183 16 16 12.4183 16 8C16 3.58172 12.4183 0 8 0C3.58172 0 0 3.58172 0 8C0 12.4183 3.58172 16 8 16Z" fill="currentColor"/>
+                            <path d="M7.00154 11C7.00154 10.4477 7.44926 10 8.00154 10C8.55383 10 9.00154 10.4477 9.00154 11C9.00154 11.5523 8.55383 12 8.00154 12C7.44926 12 7.00154 11.5523 7.00154 11Z" fill="currentColor"/>
+                            <path d="M7.0995 4.99504C7.04623 4.46228 7.46459 4 8 4C8.53541 4 8.95377 4.46228 8.9005 4.99504L8.54975 8.50248C8.52151 8.78492 8.28384 9 8 9C7.71616 9 7.47849 8.78492 7.45025 8.50248L7.0995 4.99504Z" fill="currentColor"/>
+                        </svg>
+                    </span>
+                    <div class="menu-button">
+                        <form class="form-group has-search position-relative">
+                            <span>
+                                <i class="fa fa-search position-absolute fa-2xs" style="left: 10px; top: 50%; transform: translateY(-50%); color: #aaa;"></i>
+                            </span>
+                            <input type="text" class="form-control ps-5" placeholder="Search...">
+                        </form>
+                        <a class="btn btn-secondary" href="#" id="updateNewProduct">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M11.5338 7H15.4662C15.6782 7 15.794 7.24721 15.6583 7.41005L13.6921 9.76953C13.5921 9.88947 13.4079 9.88947 13.3079 9.76953L11.3417 7.41005C11.206 7.24721 11.3218 7 11.5338 7Z" fill="currentColor"/>
+                                <path d="M0.533758 9H4.46624C4.6782 9 4.79399 8.75279 4.65829 8.58995L2.69205 6.23047C2.5921 6.11053 2.40789 6.11053 2.30794 6.23047L0.341702 8.58995C0.206009 8.75279 0.321798 9 0.533758 9Z" fill="currentColor"/>
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M8 3C6.44751 3 5.06056 3.70697 4.14268 4.81839C3.96684 5.03131 3.65169 5.06137 3.43877 4.88552C3.22585 4.70968 3.19579 4.39453 3.37164 4.18161C4.47134 2.85003 6.13662 2 8 2C10.9417 2 13.388 4.1165 13.9011 6.90967C13.9066 6.9397 13.9119 6.96981 13.917 7H12.9001C12.4371 4.71778 10.4186 3 8 3ZM3.09992 9C3.56293 11.2822 5.58137 13 8 13C9.55249 13 10.9394 12.293 11.8573 11.1816C12.0332 10.9687 12.3483 10.9386 12.5612 11.1145C12.7741 11.2903 12.8042 11.6055 12.6284 11.8184C11.5287 13.15 9.86338 14 8 14C5.05829 14 2.61198 11.8835 2.09891 9.09033C2.0934 9.0603 2.0881 9.03019 2.08304 9H3.09992Z" fill="currentColor"/>
+                            </svg>
+                            Update New Product
+                        </a>
+                    </div>
+                </div>
+
+                <table class="table table-bordered">
+                    <!-- coloring change in here -->
+                    <thead>
+                        <tr>
+                            <th>No. RO</th>
+                            <th>PN actual</th>
+                            <th>PN before</th>
+                            <th>SN</th>
+                            <th>WSID</th>
+                            <th>Unit Name</th>
+                            <th>Status</th>
+                            <th>Received Date</th>
+                            <th>Aging</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <!-- coloring change in here -->
+                    <tbody id="table-body">
+
+                    </tbody>
+                </table>
+
+                <div class="d-flex justify-content-between align-items-center">
+                    <nav>
+                        <ul class="pagination pagination-sm" id="pagination">
+
+                        </ul>
+                    </nav>
+                    <div>Total Product: <span id="total-products">0</span></div>
+                </div>
+            </div>
+
+            <div class="table-content" id="goodpart" style="display: none;">
+                <div class="table-title">
+                    <span>
+                        Good Part
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" data-bs-html="true" data-bs-custom-class="multiline" data-bs-toggle="tooltip" data-bs-placement="top" title="Good Part is a group of good master data product that's been repaired by engineer. It saves several product repaired input in daily and past which has been repaired even its got into bad again afterall.">
+                            <path d="M8 15C4.13401 15 1 11.866 1 8C1 4.13401 4.13401 1 8 1C11.866 1 15 4.13401 15 8C15 11.866 11.866 15 8 15ZM8 16C12.4183 16 16 12.4183 16 8C16 3.58172 12.4183 0 8 0C3.58172 0 0 3.58172 0 8C0 12.4183 3.58172 16 8 16Z" fill="currentColor"/>
+                            <path d="M7.00154 11C7.00154 10.4477 7.44926 10 8.00154 10C8.55383 10 9.00154 10.4477 9.00154 11C9.00154 11.5523 8.55383 12 8.00154 12C7.44926 12 7.00154 11.5523 7.00154 11Z" fill="currentColor"/>
+                            <path d="M7.0995 4.99504C7.04623 4.46228 7.46459 4 8 4C8.53541 4 8.95377 4.46228 8.9005 4.99504L8.54975 8.50248C8.52151 8.78492 8.28384 9 8 9C7.71616 9 7.47849 8.78492 7.45025 8.50248L7.0995 4.99504Z" fill="currentColor"/>
+                        </svg>
+                    </span>
+                    <div class="menu-button">
+                        <form class="form-group has-search position-relative">
+                            <span>
+                                <i class="fa fa-search position-absolute fa-2xs" style="left: 10px; top: 50%; transform: translateY(-50%); color: #aaa;"></i>
+                            </span>
+                            <input type="text" class="form-control ps-5" placeholder="Search...">
+                        </form>
+                    </div>
+                </div>
+
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th>No. Receipt</th>
+                            <th>No. RO</th>
+                            <th>PN actual</th>
+                            <th>PN before</th>
+                            <th>SN</th>
+                            <th>Unit Name</th>
+                            <th>Notes</th>
+                            <th>STL Date</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="table-body">
+
+                    </tbody>
+                </table>
+
+                <div class="d-flex justify-content-between align-items-center">
+                    <nav>
+                        <ul class="pagination pagination-sm" id="pagination">
+
+                        </ul>
+                    </nav>
+                    <div>Total Products: <span id="total-products">0</span></div>
+                </div>
+            </div>
+
+            <div class="table-content" id="unrepairpart" style="display: none;">
+                <div class="table-title">
+                    <span>
+                        Unrepair Part
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" data-bs-html="true" data-bs-custom-class="multiline" data-bs-toggle="tooltip" data-bs-placement="top" title="Unrepair Part is a group of unrepair master data product that's been checked by engineer in bad list but it never repaired due to massive broken and vonized can't be repaired. It saves several product input in daily and past which has been checked.">
+                            <path d="M8 15C4.13401 15 1 11.866 1 8C1 4.13401 4.13401 1 8 1C11.866 1 15 4.13401 15 8C15 11.866 11.866 15 8 15ZM8 16C12.4183 16 16 12.4183 16 8C16 3.58172 12.4183 0 8 0C3.58172 0 0 3.58172 0 8C0 12.4183 3.58172 16 8 16Z" fill="currentColor"/>
+                            <path d="M7.00154 11C7.00154 10.4477 7.44926 10 8.00154 10C8.55383 10 9.00154 10.4477 9.00154 11C9.00154 11.5523 8.55383 12 8.00154 12C7.44926 12 7.00154 11.5523 7.00154 11Z" fill="currentColor"/>
+                            <path d="M7.0995 4.99504C7.04623 4.46228 7.46459 4 8 4C8.53541 4 8.95377 4.46228 8.9005 4.99504L8.54975 8.50248C8.52151 8.78492 8.28384 9 8 9C7.71616 9 7.47849 8.78492 7.45025 8.50248L7.0995 4.99504Z" fill="currentColor"/>
+                        </svg>
+                    </span>
+                    <div class="menu-button">
+                        <form class="form-group has-search position-relative">
+                            <span>
+                                <i class="fa fa-search position-absolute fa-2xs" style="left: 10px; top: 50%; transform: translateY(-50%); color: #aaa;"></i>
+                            </span>
+                            <input type="text" class="form-control ps-5" placeholder="Search...">
+                        </form>
+                    </div>
+                </div>
+
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th>No. RO</th>
+                            <th>PN actual</th>
+                            <th>PN before</th>
+                            <th>Unit Name</th>
+                            <th>SN</th>
+                            <th>Notes</th>
+                            <th>Received Date</th>
+                            <th>STL Date</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="table-body">
+
+                    </tbody>
+                </table>
+
+                <div class="d-flex justify-content-between align-items-center">
+                    <nav>
+                        <ul class="pagination pagination-sm" id="pagination">
+
+                        </ul>
+                    </nav>
+                    <div>Total Product: <span id="total-products">0</span></div>
+                </div>
+            </div>
+
+            <div class="table-content" id="returnpart" style="display: none;">
+                <div class="table-title">
+                    <span>
+                        Return Part
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" data-bs-html="true" data-bs-custom-class="multiline" data-bs-toggle="tooltip" data-bs-placement="top" title="Return Part is a group of return master data product that's been checked by engineer in bad list but it never repaired due to some reasons and must back to client without any repaired history. It saves several product input in daily and past which has been checked.">
+                            <path d="M8 15C4.13401 15 1 11.866 1 8C1 4.13401 4.13401 1 8 1C11.866 1 15 4.13401 15 8C15 11.866 11.866 15 8 15ZM8 16C12.4183 16 16 12.4183 16 8C16 3.58172 12.4183 0 8 0C3.58172 0 0 3.58172 0 8C0 12.4183 3.58172 16 8 16Z" fill="currentColor"/>
+                            <path d="M7.00154 11C7.00154 10.4477 7.44926 10 8.00154 10C8.55383 10 9.00154 10.4477 9.00154 11C9.00154 11.5523 8.55383 12 8.00154 12C7.44926 12 7.00154 11.5523 7.00154 11Z" fill="currentColor"/>
+                            <path d="M7.0995 4.99504C7.04623 4.46228 7.46459 4 8 4C8.53541 4 8.95377 4.46228 8.9005 4.99504L8.54975 8.50248C8.52151 8.78492 8.28384 9 8 9C7.71616 9 7.47849 8.78492 7.45025 8.50248L7.0995 4.99504Z" fill="currentColor"/>
+                        </svg>
+                    </span>
+                    <div class="menu-button">
+                        <form class="form-group has-search position-relative">
+                            <span>
+                                <i class="fa fa-search position-absolute fa-2xs" style="left: 10px; top: 50%; transform: translateY(-50%); color: #aaa;"></i>
+                            </span>
+                            <input type="text" class="form-control ps-5" placeholder="Search...">
+                        </form>
+                    </div>
+                </div>
+
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th>No. Receipt</th>
+                            <th>No. RO</th>
+                            <th>PN actual</th>
+                            <th>PN before</th>
+                            <th>Unit Name</th>
+                            <th>SN</th>
+                            <th>Notes</th>
+                            <th>STL Date</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="table-body">
+
+                    </tbody>
+                </table>
+
+                <div class="d-flex justify-content-between align-items-center">
+                    <nav>
+                        <ul class="pagination pagination-sm" id="pagination">
+
+                        </ul>
+                    </nav>
+                    <div>Total Product: <span id="total-products">0</span></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="../assets/javascript/sectionscript.js" defer></script>
+    <script src="../assets/javascript/jumbotron.js"></script>
+    <script src="../assets/javascript/home.js" type="module"></script>
+    <script 
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" 
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" 
+        crossorigin="anonymous"
+    ></script>
+</body>
+</html>

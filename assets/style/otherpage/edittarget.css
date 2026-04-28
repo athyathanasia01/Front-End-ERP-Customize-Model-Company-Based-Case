@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+
+    background-image: url('../images/background_login.png');
+    z-index: 100;
+    background-color: #D9D9D9 !important;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    margin: 20px 30px;
+
+    gap: 7px;
+}
+
+.header-title span {
+    font-size: 20pt;
+    font-weight: bold;
+    color: #3238A9;
+}
+
+.detail-edit-container {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px 30px;
+    gap: 8px;
+
+    box-shadow: 2px 3px 10px rgba(0, 0, 0, 0.32);
+}
+
+.detail-edit-container .edit-content {
+    display: grid;
+    grid-template-columns: 2fr 7fr;
+}
+
+.detail-edit-container .edit-content#target-revenue {
+    display: grid;
+    grid-template-columns: 3fr 7fr 3fr;
+    margin-bottom: 20px;
+    margin-top: 12px;
+
+    justify-content: center;
+    align-items: center;
+}
+
+.edit-content span {
+    font-size: 13pt;
+    font-weight: normal;
+    color: black;
+}
+
+.edit-content .title {
+    font-size: 13pt;
+    font-weight: bold;
+    color: #3238A9;
+}
+
+.edit-content input {
+    font-size: 12pt;
+    font-weight: normal;
+    text-align: left;
+
+    padding: 4px 4px;
+    border-radius: 8px;
+    border: 1px solid #BCBCBC;
+    color: #000000;
+
+    margin-right: 10px;
+}
+
+.edit-content button {
+    color: white;
+    background-color: #3238A9;
+    border: none;
+    border-radius: 5px;
+    width: 170px;
+    padding: 4px 4px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s;
+
+    justify-self: flex-end;
+}
+
+.edit-content button:hover {
+    background-color: #252a87;
+    transform: translateY(-2px);
+}
+
+.detail-edit-container .daily-plan-revenue.hidden {
+    display: none;
+}
+
+.detail-edit-container .daily-plan-revenue {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.radio-cards {
+    display: flex;
+    gap: 1rem;
+}
+
+.monthly-radio-card,
+.daily-radio-card {
+    display: inline-block;
+    border: 2px solid #3f51b5;
+    border-radius: 10px;
+    padding: 1.2rem 2rem;
+    cursor: pointer;
+    transition: 0.3s;
+    min-width: 240px;
+    text-align: left;
+}
+
+.monthly-radio-card .title,
+.daily-radio-card .title {
+    font-size: 14px;
+    color: #3f51b5;
+    font-weight: 500;
+}
+
+.monthly-radio-card .value,
+.daily-radio-card .value {
+    font-size: 20px;
+    font-weight: bold;
+    color: #3f51b5;
+}
+
+/* Hide the default radio */
+.radio-cards input[type="radio"],
+.radio-cards input[type="radio"] {
+    display: none;
+}
+
+/* Style ketika dipilih */
+.radio-cards input[type="radio"]:checked + label,
+.radio-cards input[type="radio"]:checked + label {
+    background: #3f51b5;
+    color: white;
+}
+
+.radio-cards input[type="radio"]:checked + label .title,
+.radio-cards input[type="radio"]:checked + label .title,
+.radio-cards input[type="radio"]:checked + label .value,
+.radio-cards input[type="radio"]:checked + label .value {
+    color: white;
+}
+
+/* Tombol back rata kanan di bawah */
+.button-container {
+  display: flex;
+  justify-content: flex-end; /* ini membuat tombol ke kanan */
+  margin-top: 15px;
+
+  gap: 8px;
+}
+
+.button-container button#cancel-button {
+  color: white;
+  background-color: #cf3a3a;
+  border: none;
+  border-radius: 5px;
+  width: 170px;
+  padding: 7px 7px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.button-container button#cancel-button:hover {
+  background-color: #a52525;
+  transform: translateY(-2px);
+}
+
+.button-container button#finish-button {
+  color: white;
+  background-color: #4b52d4;
+  border: none;
+  border-radius: 5px;
+  width: 170px;
+  padding: 7px 7px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.button-container button#finish-button:hover {
+  background-color: #252a87;
+  transform: translateY(-2px);
+}

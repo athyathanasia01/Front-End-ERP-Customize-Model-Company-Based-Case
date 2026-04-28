@@ -1,0 +1,712 @@
+main {
+    display: grid;
+    grid-template-columns: 3fr 7fr;
+    padding-inline: 20px;
+    padding-block: 18px;
+
+    align-items: flex-start;
+
+    font-family: 'Poppins', sans-serif;
+    border-radius: 5px;
+}
+
+.bar.profile-user {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+
+    height: 380px;
+    gap: 10px;
+    
+    background-color: white;
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.10);
+    border: none;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    padding: 14px;
+}
+
+.content-top {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 12px;
+}
+
+.circle {
+    width: 180px; 
+    height: 180px;
+    border-radius: 50%;
+    background-color: #000000;
+    color: white;
+    border: none;
+    display: grid;
+    place-items: center;
+    position: relative;
+}
+
+.inner-rect {
+    min-width: 60px; 
+    transform: translateY(-1%) translateX(2%);
+    display: grid; 
+    place-items: center;
+    padding: 0 12px;
+    font-size: 49pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-align: center;
+}
+
+.user-data {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.user-data span.username {
+    font-size: 14pt;
+    font-weight: 700;
+    color: #000000;
+}
+
+.user-data span.email {
+    font-size: 11pt;
+    font-weight: 500;
+    color: #000000;
+}
+
+.text-data-user {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+
+    gap: 8px;
+}
+
+.footer-note {
+    font-size: 10pt;
+    color: #000000;
+    text-align: center;
+}
+
+.bar.navigation-user {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
+
+    height: 380px;
+    gap: 8px;
+    
+    border: none;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    padding: 14px;
+
+    background-color: #f7f5f5;
+    box-shadow: 2px 3px 10px rgba(0, 0, 0, 0.10);
+
+    overflow: hidden;
+}
+
+div.hidden {
+    display: none !important;
+}
+
+/* control nav user*/
+.control-nav-user {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.nav-user {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 3px 8px; 
+    margin: 0;
+    border-bottom: 1px solid #b3b3b3;
+
+    cursor: pointer;
+}
+
+.nav-user.hidden {
+    display: none;
+}
+
+.nav-user span {
+    margin: 0;
+    font-weight: bold;
+}
+
+/*control content edit profile*/
+.control-content {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin: 8px 10px;
+
+    overflow-y: auto;
+    white-space: nowrap;
+    scroll-behavior: smooth;
+
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE/Edge lama */
+}
+
+.control-content::-webkit-scrollbar {
+    display: none; /* Chrome, Safari */
+}
+
+.bar.navigation-user > .control-content input {
+    flex-wrap: nowrap;
+    justify-content: stretch;
+    margin-bottom: 3px;
+    border-radius: 20px;
+    padding: 4px 18px;
+    border: 0.3px solid rgb(170, 170, 170);
+}
+
+.edit-excel-content .edit-excel-form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 4px;
+    margin-bottom: 8px;
+}
+
+.edit-excel-form > span {
+    font-size: 14pt;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 8px;
+}
+
+.edit-excel-form > .edit-excel-rc {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.edit-excel-content .button-excel-form {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.button-excel-form > button {
+    min-width: 120px;
+    padding: 8px;
+    text-transform: uppercase;
+}
+
+.button-excel-form .btn-cancel {
+    background-color: #595959;
+    color: white;
+}
+
+.button-excel-form .btn-edit {
+    background-color: rgb(216, 39, 39);
+    color: white;
+}
+
+.button-excel-form .btn-cancel:hover {
+    background-color: #000000 !important;
+    color: white !important;
+
+    transform: translateY(3%);
+}
+
+.button-excel-form .btn-edit:hover {
+    background-color: rgb(170, 31, 31) !important;
+    color: white !important;
+
+    transform: translateY(3%);
+}
+
+/* profile */
+.edit-profile-content input {
+    border-radius: 5px !important;
+}
+
+.edit-profile-content .edit-profile-form{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 4px;
+    margin-bottom: 8px;
+}
+
+.edit-profile-form > span {
+    font-size: 18pt;
+    font-weight: 900;
+    color: #000000;
+    margin-bottom: 8px;
+}
+
+.edit-profile-form > .edit-profile-user {
+    flex: 1;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.edit-profile-user > span {
+    flex: 28%;
+    font-size: 12pt;
+    font-weight: 600;
+    color: #000000;
+}
+
+.edit-profile-user > input {
+    flex: 72%;
+}
+
+.edit-profile-content .change-password-form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 4px;
+}
+
+.change-password-form > span {
+    font-size: 18pt;
+    font-weight: 900;
+    color: #000000;
+}
+
+.change-password-form > .edit-profile-user {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    width: 100%;
+    gap: 4px;
+}
+
+.edit-profile-content .button-edit-form {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.button-edit-form > button {
+    min-width: 120px;
+    padding: 8px;
+    text-transform: uppercase;
+}
+
+.button-edit-form .btn-cancel {
+    background-color: #595959;
+    color: white;
+}
+
+.button-edit-form .btn-edit {
+    background-color: rgb(216, 39, 39);
+    color: white;
+}
+
+.button-edit-form .btn-cancel:hover {
+    background-color: #000000 !important;
+    color: white !important;
+
+    transform: translateY(3%);
+}
+
+.button-edit-form .btn-edit:hover {
+    background-color: rgb(170, 31, 31) !important;
+    color: white !important;
+
+    transform: translateY(3%);
+}
+
+/*control edit member control*/
+.member-control-content .member-control-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.member-control-title span {
+    font-size: 14pt;
+    font-weight: bold;
+    color: #000000;
+}
+
+.member-control-title .btn.btn-cancel {
+    padding: 7px 10px;
+    background-color: #595959;
+    color: white;
+    min-width: 130px;
+}
+
+.member-control-title .btn.btn-cancel:hover {
+    background-color: #000000 !important;
+    color: white !important;
+
+    transform: translateY(3%);
+}
+
+.member-control-title .btn.btn-add-member {
+    padding: 7px 10px;
+    background-color: #C9211E;
+    color: white;
+    min-width: 130px;
+}
+
+.member-control-title .btn.btn-add-member:hover {
+    background-color: #96100E !important;
+    color: white !important;
+
+    transform: translateY(3%);
+}
+
+.member-control-content table {
+    justify-content: center;
+    align-items: center;
+}
+
+.member-control-content table th {
+    background-color: #000000;
+    color: white;
+    text-align: center;
+    font-size: 12pt;
+}
+
+.member-control-content table th.hidden {
+    display: none;
+}
+
+.member-control-content table td {
+    background-color: white;
+    color: #000000;
+    text-align: center;
+    border-bottom: 1px solid transparent;
+    align-content: center;
+    font-size: 10pt;
+}
+
+.member-control-content table tr:last-child td {
+    border-bottom: 1px solid #000000;
+}
+
+.member-control-content table td:last-child {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.member-control-content table td.hidden {
+    display: none;
+}
+
+.member-control-content table td button {
+    background-color: white;
+    margin: 2px;
+    padding: 5px;
+    border-radius: 3px;
+    box-shadow: 2px 2px 1px rgba(180, 180, 180, 0.4);
+    border: none;
+}
+
+.btn-set-active-member {
+    background-color: #595959 !important;
+    color: white !important;
+}
+
+.btn-set-active-member:hover {
+    background-color: #000000 !important;
+    color: white !important;
+}
+
+.btn-edit-password-member {
+    background-color: #C9211E !important;
+    color: white !important;
+}
+
+.btn-edit-password-member:hover {
+    background-color: #96100E !important;
+    color: white !important;
+}
+
+.circle-mini.inactive {
+    width: 10px; 
+    height: 10px;
+    border-radius: 50%;
+    background-color: #C9211E;
+    color: white;
+    border: none;
+    display: grid;
+    place-items: center;
+    position: relative;
+}
+
+.circle-mini.active {
+    width: 10px; 
+    height: 10px;
+    border-radius: 50%;
+    background-color: #5057D7;
+    color: white;
+    border: none;
+    display: grid;
+    place-items: center;
+    position: relative;
+}
+
+.inner-rect-mini {
+    min-width: 5px; 
+    display: grid; 
+    place-items: center;
+    padding: 0 12px;
+    font-size: 49pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-align: center;
+}
+
+.member-control-content table td button.btn-set-active-member {
+    min-width: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+}
+
+.member-control-content table td button.hidden {
+    display: none;
+}
+
+.member-control-content table td button:hover {
+    box-shadow: 2px 2px 1px rgba(180, 180, 180, 0.7);
+}
+
+.member-control-content .btn.btn-cancel {
+    background-color: #595959;
+    color: white;
+    text-transform: uppercase;
+    align-self: flex-end;
+    width: 130px;
+}
+
+.member-control-content .btn.btn-cancel:hover {
+    background-color: #000000 !important;
+    color: white !important;
+
+    transform: translateY(3%);
+}
+
+/* control content add member*/
+.add-member-content input {
+    border-radius: 5px !important;
+}
+
+.add-member-content > span {
+    font-size: 18pt;
+    font-weight: 900;
+    color: #000000;
+}
+
+.add-member-content > .add-member-control-form,
+.add-member-content > .add-member-control-role {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.add-member-control-role.hidden {
+    display: none;
+}
+
+.add-member-control-form span {
+    font-size: 12pt;
+    font-weight: 600;
+    color: #000000;
+}
+
+.add-member-control-role span {
+    font-size: 12pt;
+    font-weight: 600;
+    color: #000000;
+    min-width: 100px;
+}
+
+.add-member-control-role > div.dropdown-add-member button {
+    padding: 8px 10px;
+
+    color: #000000;
+    background-color: white;
+    border: 1.2px solid #BCBCBC;
+}
+
+.add-member-control-role > div.dropdown-add-member button:hover {
+    color: white;
+    background-color: #8f8f8f;
+    border: 0px;
+
+    transform: translateY(3%);
+}
+
+.add-member-content .password-member-add {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 4px;
+}
+
+.add-member-content .button-container {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+}
+
+.add-member-content button {
+    min-width: 130px;
+    text-transform: uppercase;
+    padding: 8px;
+}
+
+.add-member-content .btn-cancel {
+    padding: 7px 10px;
+    background-color: #595959;
+    color: white;
+    min-width: 130px;
+}
+
+.add-member-content .btn-cancel:hover {
+    background-color: #000000 !important;
+    color: white !important;
+
+    transform: translateY(3%);
+}
+
+.add-member-content .btn-add {
+    padding: 7px 10px;
+    background-color: #C9211E;
+    color: white;
+    min-width: 130px;
+}
+
+.add-member-content .btn-add:hover {
+    background-color: #96100E !important;
+    color: white !important;
+
+    transform: translateY(3%);
+}
+
+/* overlay edit member */
+section.overlay-edit-member {
+    background-color: rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    z-index: 2000;
+
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+}
+
+section.overlay-edit-member.hidden {
+    display: none;
+}
+
+.overlay-edit-member .container-edit-member-password {
+    width: fit-content;
+    max-width: min(800px, 92vw);
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    padding: 18px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    gap: 8px;
+}
+
+.container-edit-member {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 20px;
+
+    justify-content: center;
+    align-items: center;
+}
+
+.container-edit-member span {
+    font-size: 12pt;
+    color: black;
+}
+
+.container-edit-member .title {
+    align-items: center;
+    justify-content: center;
+    font-size: 14pt;
+    font-weight: bold;
+    color: #000000;
+}
+
+.password-container {
+    margin-top: 20px;
+}
+
+.password-container input {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    outline: none;
+}
+
+.password-container input:focus {
+    border-color: #9ca3af;
+}
+
+.overlay-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    border: none;
+    background: transparent;
+    color: white;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+#overlay-edit {
+    justify-content: center;
+    align-self: flex-end;
+    width: 120px;
+    background-color: #d42727 !important;
+    text-transform: uppercase !important;
+    color: white !important;
+
+    margin-top: 20px;
+}
+
+#overlay-edit:hover {
+    background-color: #b12222 !important;
+    color: white !important;
+}

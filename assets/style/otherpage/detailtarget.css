@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    margin: 20px 30px;
+
+    gap: 7px;
+}
+
+.header-title span {
+    font-size: 20pt;
+    font-weight: bold;
+    color: #000000;
+}
+
+.detail-container {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px 30px;
+    gap: 8px;
+
+    box-shadow: 2px 3px 10px rgba(0, 0, 0, 0.32);
+}
+
+.detail-container .detail-content {
+    display: grid;
+    grid-template-columns: 2fr 7fr;
+}
+
+.detail-content span {
+    font-size: 13pt;
+    font-weight: normal;
+    color: black;
+}
+
+.detail-content .title {
+    font-size: 13pt;
+    font-weight: bold;
+    color: #000000;
+}
+
+.detail-content#target-revenue {
+    margin-bottom: 10px;
+}
+
+hr {
+    width: 80%;
+    line-height: 3px;
+    align-self: center;
+}
+
+.detail-container span.title {
+    font-size: 13pt;
+    font-weight: bold;
+    color: #000000;
+}
+
+.detail-container table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: center;
+  font-size: 14px;
+  font-family: "Poppins" !important;
+  background-color: white;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+
+  justify-self: center;
+  align-self: center;
+}
+
+/* Header */
+.detail-container thead th {
+  background-color: #000000;
+  color: white;
+  padding: 10px 0;
+  border: 1px solid #000000;
+}
+
+/* Isi tabel */
+.detail-container tbody td {
+  padding: 10px 0;
+  color: #333;
+}
+
+.detail-container tbody tr:last-child td {
+    border-bottom: 1px solid #000000;
+}
+
+/* Hover effect */
+.detail-container tbody tr:hover {
+  background-color: #e8ecff;
+  transition: background-color 0.2s ease-in-out;
+}
+
+/* Tombol back rata kanan di bawah */
+.button-container {
+  display: flex;
+  justify-content: flex-end; /* ini membuat tombol ke kanan */
+  margin-top: 15px;
+}
+
+.button-container button#back-button {
+  color: white;
+  background-color: #595959;
+  border: none;
+  border-radius: 5px;
+  width: 170px;
+  padding: 10px 12px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.button-container button#back-button:hover {
+  background-color: #000000;
+  transform: translateY(3px);
+}

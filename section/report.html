@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Athanasia Repair Center Indonesia</title>
+
+    <link rel="icon" type="image/png" href="../assets/images/logo_browser.png" />
+
+    <!-- style -->
+    <link rel="stylesheet" href="../assets/style/style.css" />
+    <link rel="stylesheet" href="../assets/style/sectionstyle/report.css" />
+
+    <!-- fonts Poppins -->
+    <link 
+        rel="preconnect" 
+        href="https://fonts.googleapis.com"
+    >
+    <link 
+        rel="preconnect" 
+        href="https://fonts.gstatic.com" 
+        crossorigin
+    >
+    <link 
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" 
+        rel="stylesheet"
+    >
+
+    <!-- style bootstrap -->
+    <link 
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" 
+        rel="stylesheet" 
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" 
+        crossorigin="anonymous"
+    >
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="jumbotron">
+            <div class="jumbotron-left">
+                <button id="openDrawer" class="drawer-button">
+                    <img 
+                        src="../assets/images/drawer_nav_icon.png"
+                        alt="Drawer Icon"
+                        class="drawer-icon"
+                    />
+                </button>
+            </div>
+
+            <div class="jumbotron-center">
+                <h2></h2>
+                <span>Part of Athanasia Corporation Indonesia</span>
+            </div>
+
+            <div class="jumbotron-right d-flex align-items-center">
+                <img 
+                    src="../assets/images/profile.png"
+                    alt="Profile Picture"
+                    class="profile-picture"
+                    style="width:23px; height:23px; border-radius:50%;"
+                />
+                <div class="dropdown-profile">
+                    <button class="btn btn-transparant dropdown-toggle d-flex align-items-center" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false" style="color: white;"></button>
+                    <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end" aria-labelledby="dropdownMenuButton">
+                        <li><a class="dropdown-item" href="../otherpage/profile.html">Profile</a></li>
+                        <li><a class="dropdown-item" href="#">Settings</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="#">Logout</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVIGATION DRAWER -->
+    <div id="drawerOverlay" class="overlay"></div>
+    <div id="navDrawer" class="navigationDrawer">
+        <ul class="drawer-menu-top">
+            <li class="masterdata-drawer">
+                <a href="home.html" data-target="masterdata">
+                    <img 
+                        src="../assets/images/ic_master_data_non_active.png"
+                        alt="Master Data Active"
+                        class="drawer-icon cur"
+                    />
+                    <img 
+                        src="../assets/images/ic_master_data_hover.png"
+                        alt="Master Data Active"
+                        class="drawer-icon hover hidden"
+                    />
+                    Master Data
+                </a>
+            </li>
+            <li class="leaderboard-drawer">
+                <a href="leaderboard.html" data-target="leaderboard">
+                    <img 
+                        src="../assets/images/ic_leaderboard_non_active.png"
+                        alt="Leaderboard"
+                        class="drawer-icon cur"
+                    />
+                    <img 
+                        src="../assets/images/ic_leaderboard_hover.png"
+                        alt="Leaderboard"
+                        class="drawer-icon hover hidden"
+                    />
+                    Leaderboard
+                </a>
+            </li>
+            <li class="targetting-drawer">
+                <a href="targetting.html" data-target="targetting">
+                    <img 
+                        src="../assets/images/ic_target_non_active.png"
+                        alt="Targetting"
+                        class="drawer-icon cur"
+                    />
+                    <img 
+                        src="../assets/images/ic_target_hover.png"
+                        alt="Targetting"
+                        class="drawer-icon hover hidden"
+                    />
+                    Targetting
+                </a>
+            </li>
+            <li class="report-drawer">
+                <a href="#" data-target="report" class="active">
+                    <img 
+                        src="../assets/images/ic_report_active.png"
+                        alt="Report"
+                        class="drawer-icon cur"
+                    />
+                    <img 
+                        src="../assets/images/ic_report_hover.png"
+                        alt="Report"
+                        class="drawer-icon hover hidden"
+                    />
+                    Report
+                </a>
+            </li>
+        </ul>
+
+        <ul class="drawer-menu-bottom">
+            <li class="logout-drawer">
+                <a href="../index.html" data-target="logout" id="logoutButton" class="active">
+                    <img 
+                        src="../assets/images/ic_logout_non_active.png"
+                        alt="Logout"
+                        class="drawer-icon"
+                    />
+                    Logout
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <!-- MAIN CONTENT: REPORT -->
+    <main>
+        <div class="header-report">
+            <span class="title">Report All Center</span>
+            <button class="btn-add-center hidden">
+                <svg width="20" height="20" viewBox="0 0 8 8" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 0C4.27614 0 4.5 0.223858 4.5 0.5V3.5H7.5C7.77614 3.5 8 3.72386 8 4C8 4.27614 7.77614 4.5 7.5 4.5H4.5V7.5C4.5 7.77614 4.27614 8 4 8C3.72386 8 3.5 7.77614 3.5 7.5V4.5H0.5C0.223858 4.5 0 4.27614 0 4C0 3.72386 0.223858 3.5 0.5 3.5H3.5V0.5C3.5 0.223858 3.72386 0 4 0Z" fill="currentColor"/>
+                </svg>
+                Add New Center
+            </button>
+        </div>
+        <div class="content-report">
+            
+        </div>
+    </main>
+
+    <script src="../assets/javascript/sectionscript.js" defer></script>
+    <script src="../assets/javascript/jumbotron.js"></script>
+    <script src="../assets/javascript/report.js" type="module"></script>
+    
+    <script 
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" 
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" 
+        crossorigin="anonymous"
+    ></script>
+</body>
+</html>
